@@ -2,13 +2,13 @@ SRTF CPU Scheduling Visualizer
 
 An interactive, responsive single-page web application designed to simulate and visualize the Shortest Remaining Time First (SRTF) CPU scheduling algorithm. Built with a focus on educational clarity and modern UI/UX principles.
 
-🚀 Live Demo
+. Live Demo
 
 Click here to view the live application
 
 (Note: Replace this with your actual GitHub Pages link after deployment)
 
-✨ Features
+ . Features
 
 Real-time Visualization: Watch the CPU execution flow with a dynamic Gantt chart.
 
@@ -44,7 +44,7 @@ Responsive Design: Fully optimized for mobile, tablet, and desktop viewing.
 
 Theme Support: Toggle between professional Light and Dark modes.
 
-📊 Algorithm Overview
+. Algorithm Overview
 
 Shortest Remaining Time First (SRTF) is the preemptive version of the Shortest Job First (SJF) algorithm.
 
